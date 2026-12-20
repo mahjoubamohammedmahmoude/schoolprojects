@@ -60,7 +60,7 @@ h2{
 }
 h3{margin:0 0 8px;color:var(--navy);font-size:1.1rem}
 p{margin:0 0 10px}
-#apropos p{max-width:75ch;font-size:1.05rem}
+#apropos p{max-width:90ch;font-size:1.05rem}
 
 /* Compétences */
 .grille-competences{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
